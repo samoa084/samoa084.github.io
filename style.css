@@ -1,0 +1,92 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background-image: url("../bilder/Backgraund\ temu\ war.png");
+  background-repeat: no-repeat;
+  background-size: 1470px;
+  bottom: unset;
+  top: 400px !important;
+  color: white;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+}
+
+#money-display {
+  position: fixed;
+  top: 10px;
+  right: 20px;
+  font-size: 24px;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: 2px solid limegreen;
+}
+
+.float-text {
+  position: absolute;
+  color: lime;
+  font-size: 20px;
+  pointer-events: none;
+  animation: floatUp 1s ease-out forwards;
+}
+
+@keyframes floatUp {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-50px);
+  }
+}
+body {
+  background-color: #f0f0f0;
+  text-align: center;
+  margin-top: 100px;
+  font-family: Arial, sans-serif;
+}
+
+#oneTimeButton {
+  padding: 15px 30px;
+  font-size: 18px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#oneTimeButton:hover {
+  background-color: #45a049;
+}
+body {
+  background-color: #f0f0f0;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  height: 100vh;
+}
+
+#oneTimeButton {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 15px 30px;
+  font-size: 18px;
+  background-color: #4caf50;
+  color: bisque;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#oneTimeButton:hover {
+  background-color: #45a049;
+}

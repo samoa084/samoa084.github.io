@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Temu war</title>
+  </head>
+  <body>
+    <div id="money-display">$0</div>
+    <button id="oneTimeButton">UPGRADE CLICKS!</button>
+    <script src="script.js"></script>
+    <script>
+      const oneTimeButton = document.getElementById("oneTimeButton");
+
+      oneTimeButton.addEventListener("click", () => {
+        alert("You clicked the button!");
+        oneTimeButton.style.display = "none";
+      });
+    </script>
+  </body>
+</html>
